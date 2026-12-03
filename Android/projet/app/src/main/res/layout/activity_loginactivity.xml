@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:gravity="center"
+            android:text="✚"
+            android:textSize="42sp"
+            android:textColor="#FFFFFF"
+            android:background="#247BA0"
+            android:layout_marginTop="65dp"
+            android:layout_marginBottom="22dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MediCare"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#173B57"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bienvenue chez MediCare"
+            android:textSize="15sp"
+            android:textColor="#71869A"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="45dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Se connecter"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#173B57"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connectez-vous pour gérer vos rendez-vous."
+            android:textSize="14sp"
+            android:textColor="#71869A"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp"/>
+
+        <EditText
+            android:id="@+id/loginUser"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Adresse e-mail"
+            android:padding="16dp"
+            android:backgroundTint="#247BA0"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="18dp"/>
+
+        <EditText
+            android:id="@+id/loginPass"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Mot de passe"
+            android:padding="16dp"
+            android:backgroundTint="#247BA0"
+            android:inputType="textPassword"
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Se connecter"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#247BA0"/>
+
+        <Button
+            android:id="@+id/txtGoToRegister"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Créer un nouveau compte"
+            android:textColor="#247BA0"
+            android:backgroundTint="#F4F8FC"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

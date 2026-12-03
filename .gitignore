@@ -1,0 +1,15 @@
+# Android
+Android/.gradle/
+Android/**/build/
+Android/local.properties
+Android/.idea/
+Android/**/.idea/
+
+# Backend
+Backend/.env
+Backend/vendor/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

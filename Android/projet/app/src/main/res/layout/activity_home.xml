@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="12dp"
+            android:paddingBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="MediCare ✚"
+                android:textColor="#087EAD"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:background="#DCEEFF"
+                android:gravity="center"
+                android:text="🔔"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- WELCOME BANNER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="#D9EDFF"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="18dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bonjour ! 👋"
+                    android:textColor="#087EAD"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Votre santé est notre priorité"
+                    android:textColor="#173B57"
+                    android:textSize="21sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Trouvez le médecin qu'il vous faut."
+                    android:textColor="#526B80"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="✓ Consultation facile"
+                    android:textColor="#087EAD"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="65dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="🏥"
+                android:textSize="48sp" />
+        </LinearLayout>
+
+        <!-- SEARCH -->
+        <EditText
+            android:id="@+id/etSearchDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="22dp"
+            android:backgroundTint="#087EAD"
+            android:hint="🔍 Rechercher un médecin..."
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textSize="14sp" />
+
+        <!-- SPECIALTIES -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Spécialités médicales"
+            android:textColor="#173B57"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="105dp"
+                    android:layout_height="100dp"
+                    android:background="#FFE6EB"
+                    android:gravity="center"
+                    android:text="❤️&#10;Cardiologie"
+                    android:textColor="#173B57"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="105dp"
+                    android:layout_height="100dp"
+                    android:layout_marginStart="10dp"
+                    android:background="#DCEEFF"
+                    android:gravity="center"
+                    android:text="🦷&#10;Dentisterie"
+                    android:textColor="#173B57"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="105dp"
+                    android:layout_height="100dp"
+                    android:layout_marginStart="10dp"
+                    android:background="#FFF0D9"
+                    android:gravity="center"
+                    android:text="👶&#10;Pédiatrie"
+                    android:textColor="#173B57"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="105dp"
+                    android:layout_height="100dp"
+                    android:layout_marginStart="10dp"
+                    android:background="#E1F5EC"
+                    android:gravity="center"
+                    android:text="👁&#10;Ophtalmologie"
+                    android:textColor="#173B57"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="105dp"
+                    android:layout_height="100dp"
+                    android:layout_marginStart="10dp"
+                    android:background="#EAE4FF"
+                    android:gravity="center"
+                    android:text="🩺&#10;Médecine générale"
+                    android:textColor="#173B57"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- DOCTORS TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Nos médecins"
+            android:textColor="#173B57"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <!-- DOCTOR 1 -->
+        <LinearLayout
+            android:id="@+id/cardAhmed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:orientation="horizontal"
+            android:padding="14dp">
+
+            <ImageView
+                android:layout_width="105dp"
+                android:layout_height="135dp"
+                android:contentDescription="Photo du médecin Ahmed"
+                android:scaleType="centerCrop"
+                android:src="@drawable/doctor_ahmed" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dr. Ahmed Ben Ali"
+                    android:textColor="#173B57"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Cardiologue"
+                    android:textColor="#087EAD"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="⭐ 4.8 • Disponible"
+                    android:textColor="#526B80"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnBookDoctor1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#087EAD"
+                    android:text="Prendre RDV"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- DOCTOR 2 -->
+        <LinearLayout
+            android:id="@+id/cardSara"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:orientation="horizontal"
+            android:padding="14dp">
+
+            <ImageView
+                android:layout_width="105dp"
+                android:layout_height="135dp"
+                android:contentDescription="Photo du médecin Sara"
+                android:scaleType="centerCrop"
+                android:src="@drawable/doctor_sara" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dr. Sara Maarouf"
+                    android:textColor="#173B57"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Pédiatre"
+                    android:textColor="#087EAD"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="⭐ 4.7 • Disponible"
+                    android:textColor="#526B80"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnBookDoctor2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#087EAD"
+                    android:text="Prendre RDV"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- DOCTOR 3 -->
+        <LinearLayout
+            android:id="@+id/cardDorra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:orientation="horizontal"
+            android:padding="14dp">
+
+            <ImageView
+                android:layout_width="105dp"
+                android:layout_height="135dp"
+                android:contentDescription="Photo du médecin Dorra"
+                android:scaleType="centerCrop"
+                android:src="@drawable/doctor_dorra" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dr. Dorra Mrad"
+                    android:textColor="#173B57"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Orthoptiste"
+                    android:textColor="#087EAD"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Consultation sur rendez-vous"
+                    android:textColor="#526B80"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnBookDoctor3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#087EAD"
+                    android:text="Prendre RDV"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- DOCTOR 4 -->
+        <LinearLayout
+            android:id="@+id/cardMahdi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:orientation="horizontal"
+            android:padding="14dp">
+
+            <ImageView
+                android:layout_width="105dp"
+                android:layout_height="135dp"
+                android:contentDescription="Photo du médecin Mahdi"
+                android:scaleType="centerCrop"
+                android:src="@drawable/doctor_mahdi" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dr. Mahdi Raboudi"
+                    android:textColor="#173B57"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Médecin généraliste"
+                    android:textColor="#087EAD"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Consultation sur rendez-vous"
+                    android:textColor="#526B80"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnBookDoctor4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#087EAD"
+                    android:text="Prendre RDV"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- NO RESULTS -->
+        <TextView
+            android:id="@+id/txtNoResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="Aucun médecin trouvé."
+            android:textColor="#718096"
+            android:textSize="15sp"
+            android:visibility="gone" />
+
+        <!-- MY APPOINTMENTS -->
+        <Button
+            android:id="@+id/btnHomeAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#173B57"
+            android:text="📅 Mes rendez-vous"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+</ScrollView>
